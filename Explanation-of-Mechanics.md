@@ -1,4 +1,4 @@
-This page documents the inner workings of the game and how everything functions internally.
+This page documents the inner workings of the game and how everything functions internally including a short explanation of each important script and custom component.
 
 # Movement and Control
 For this project we are using the new Unity Input System as it is more robust and easier to use once understood. We can easily add new actions and new bindings to existing actions. This system also makes it easy to implement support for other controllers besides keyboard and mouse and we can also let the player set their own custom bindings if they wish.
