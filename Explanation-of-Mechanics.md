@@ -10,7 +10,7 @@ The player controller is a modified version of the Starter Assets Third-Person C
 The camera is controlled using the Cinemachine system. This system makes it easy to implement camera collision, movement, and other behaviour without the need of much scripting work. The camera follows a set transform on the player and orbits around it using the input from the mouse delta. If the game is using a gamepad for input instead, the orbit uses the right joystick.
 
 ### Leaning Animator
-The player controller contains a Leaning Animator component from FImpossible Creations. This component adds some flair to the movement of the character by procedurally animating the character to lean in the direction of movement or when accelerating, as well as tilting the player when standing on ramps. The component is easily tweakable to our needs for either subtle or very exaggerated movement effects.
+The player controller contains a Leaning Animator component from FImpossible Creations. This component adds some flair to the movement of the character by procedurally animating the character to lean in the direction of movement or when accelerating, as well as tilting the player when standing on slopes. The component is easily tweakable to our needs for either subtle or very exaggerated movement effects.
 
 ### IK Feet
 This script allows the feet of the player to utilize inverse-kinematics for animation. We use this system in order to make the player character appear more natural and create immersion in the world by making the character's feet conform to the surface they are standing on. This effect is very noticable when standing on uneven ground or on slopes.
