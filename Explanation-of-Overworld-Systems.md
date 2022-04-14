@@ -26,4 +26,15 @@ When the enemy is **wandering**, it picks a random point on the **_NavMesh_** wi
 ### Enemy
 This script handles some logic for entering combat and also holds some important information for the **_Game Manager_** to access. The enemy has a kinematic **_Rigidbody_** component for the purpose of collision detection and a **_Sphere Collider_** to act as a trigger to start combat.
 
-Each enemy has a unique ID property The enemy
+Each instance of an enemy has a unique ID property to identify each specific enemy in the scene. This ID **_must_ be unique** for every enemy as the **_Game Manager_** needs to use this ID in order to figure out which enemies have already been fought and defeated and in turn - deactivate them from the scene.
+
+Each enemy has an additional **combat** prefab that they need to reference in order for the **_Game Manager_** to tell the **_Battle System_** which object to instantiate when combat begins.
+
+# Potions
+Potions are quite simple mechanically. There's a **_Sphere Collider_** and a **_Rigidbody_** component to register collisions and when a player collides with it, the **_Game Manager_** adds one to its potion count and the potion is destroyed in the world. Potions have an almost identical ID system to the enemies for the same purpose and thus each instance of a potion also needs a unique ID when placed.
+
+# Game Manager
+The **_Game Manager_** is very important to the game. It is a singleton and so only one exists when the game is ran, regardless of the scene. This makes it a very useful tool for holding important or persistent information between scenes and in all states of the game. It is also statically instanced, making it very easy to get and set information in any script (by using `GameManager.Instance`) without the need to be referenced.
+
+# Scene Loader
+This object and script manages scene transitions. Using the child **_Canvas_**, we can animate all kinds of scene transition effects that will play between scene changes. The **_Scene Loader_** is a prefab and it needs to be placed in every scene that we want to transition to (basically every scene).
