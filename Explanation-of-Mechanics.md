@@ -13,7 +13,7 @@ The camera is controlled using the Cinemachine system. This system makes it easy
 The player controller contains a Leaning Animator component from FImpossible Creations. This component adds some flair to the movement of the character by procedurally animating the character to lean in the direction of movement or when accelerating, as well as tilting the player when standing on slopes. The component is easily tweakable to our needs for either subtle or very exaggerated movement effects.
 
 ### IK Feet
-This script allows the feet of the player to utilize inverse-kinematics for animation. We use this system in order to make the player character appear more natural and create immersion in the world by making the character's feet conform to the surface they are standing on. This effect is very noticable when standing on uneven ground or on slopes.
+This script allows the feet of the player to utilize inverse-kinematics for animation. We use this system in order to make characters appear more natural in the world by making the character's feet conform to the surface they are standing on. This effect improves the player's immersion and is very noticable when standing on uneven ground or on slopes.
 
 # Enemies
 Each enemy type is a prefab object that is placed in the scene by a level designer. They have two main scripts to control their behaviour.
