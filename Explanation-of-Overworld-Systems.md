@@ -34,7 +34,7 @@ Each enemy has an additional **combat** prefab that they need to reference in or
 Potions are quite simple mechanically. There's a **_Sphere Collider_** and a **_Rigidbody_** component to register collisions and when a player collides with it, the **_Game Manager_** adds one to its potion count and the potion is destroyed in the world. Potions have an almost identical ID system to the enemies for the same purpose and thus each instance of a potion also needs a unique ID when placed.
 
 # Game Manager
-The **_Game Manager_** is very important to the game. It is a singleton and so only one exists when the game is ran, regardless of the scene. This makes it a very useful tool for holding important or persistent information between scenes and in all states of the game. It is also statically instanced, making it very easy to get and set information in any script (by using `GameManager.Instance`) without needing to be referenced first.
+The **_Game Manager_** is very important to the game. It is a singleton and so only one exists when the game is ran, regardless of the scene. This makes it a very useful tool for holding important or persistent information between scenes and in all states of the game. It is also statically instanced, making it very easy to get and set information in the **_Game Manager_** from any script (by using `GameManager.Instance`) without needing to reference it first.
 
 # Scene Loader
 This object and script manages scene transitions. Using the child **_Canvas_**, we can animate all kinds of scene transition effects that will play between scene changes. The **_Scene Loader_** is a prefab and it needs to be placed in every scene that we want to transition to (basically every scene).
