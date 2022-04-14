@@ -1,7 +1,7 @@
 This page documents the inner workings of the game and how everything functions internally including a short explanation of each important script and custom component.
 
 # Movement and Control
-For this project we are using the new Unity Input System as it is more robust and easier to use once understood compared to the old input system. We can easily add new actions and new bindings to existing actions. This system also makes it easy to implement support for other controllers besides keyboard and mouse and we can also let the player set their own custom bindings if they wish.
+For this project we are using the new Unity Input System as it is more robust and easier to use once understood compared to the old input system. We can easily add new actions and new bindings to existing actions, implement support for other controllers and gamepads besides keyboard and mouse, and we can also let the player set their own custom, persistent bindings if they wish.
 
 ### Base
 The player controller is a modified version of the Starter Assets Third-Person Character Controller asset. This controller uses the built-in Unity Character Controller component for movement as we don't need a great deal of physics interaction from the player besides simple gravity, and being able to reliably scale stairs, ramps, and move predictably and precisely is of greater importance in this game. The player moves with the W, A, S, and D keys on the keyboard or the arrow keys. If a gamepad is used instead, the left joystick moves the player.
