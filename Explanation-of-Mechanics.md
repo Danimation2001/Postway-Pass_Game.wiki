@@ -19,6 +19,8 @@ This script allows the feet of the player to utilize inverse-kinematics for anim
 Each enemy type is a prefab object that is placed in the scene by a level designer. They have two main scripts to control their behaviour.
 
 ### Controller
+This script controls the movement of the enemy and how it behaves in the world. It utilizes the NavMeshAgent component attached to the object to move the enemy to different targets in the world. It has two states: wandering, and chasing.
 
+When the enemy is wandering, it picks a random point on the NavMesh within a defined radius of its inital position and moves towards it. It will then wait for a couple of seconds before picking another point to move to. The enemy will repeat this cycle indefinitely as long as it is in its wandering state. If a player enters the enemy's detection radius, the enemy will enter a chasing state. The enemy will chase the player as long as they remain inside the detection radius but will return to wandering if the player manages to leave it.
 
 ### Enemy
