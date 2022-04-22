@@ -6,7 +6,7 @@ Postway Pass is a game set in a neo-fantasy world full of spirits and mysterious
 
 # Colour Palettes
 
-The colour palette of Postway Pass consists of more cool toned colours, with deep purples and deep blues. To appear to the mysterious side, deep toned colours will be used predominantly with only subtle accents and pops in bright neon colours for elements that are glowing, sch a eyes or the mail collectables. Each season 'level' will have it's own colour palette but will still fit within the moody and mysterious colour scheme of the game.
+The colour palette of Postway Pass consists of more cool toned colours, with deep purples and deep blues. To appear to the mysterious side, deep toned colours will be used predominantly with only subtle accents and pops in bright neon colours for elements that are glowing, such as eyes or the mail collectables. Each season 'level' will have it's own colour palette but will still fit within the moody and mysterious colour scheme of the game.
 
 
 
