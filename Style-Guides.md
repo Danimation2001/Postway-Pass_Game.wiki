@@ -29,3 +29,5 @@ Objects under this title reflect the polycount and rules of those in ‘Other Ob
 
 # Texturing Standards
 > texture sizes , texture maps etc 
+
+Texture sizes are 1028 x 1028 and all individual items (eg. Hat, Bag, Shoes, etc) will have their own UV map for ease of texturing. Some exceptions can be made for items that are tight and well unwrapped.  
