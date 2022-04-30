@@ -8,7 +8,7 @@
 
 ## Prefabs
 
-### Characters (includes enemies)
+### Characters
 - 
 - 
 
