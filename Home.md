@@ -1,6 +1,6 @@
  📬 Welcome to the Postway Pass wiki! This wiki should tell you anything and everything you need to know about our game and how it works!
 
-<img src="https://cdn.discordapp.com/attachments/953217089047507006/969980673899257956/IMG_3363.png" width="480">
+<img src="https://cdn.discordapp.com/attachments/953217089047507006/969980673899257956/IMG_3363.png" width="720">
 
 ## Shortcuts
 * [Game Design](https://github.com/Danimation2001/Postway-Pass_Game/wiki/Game-Design)
