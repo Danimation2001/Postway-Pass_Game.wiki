@@ -15,17 +15,17 @@ In this editor we want to select the **"Player_Rig"** namespace, click **_Delete
 ![optional 2](https://user-images.githubusercontent.com/69413458/166200233-8f537bc7-037f-43fd-a77f-3c73bf5a9546.PNG)
 
 
-## Step 3
+## Step 3. Select the Deformer Joints
 In the **_Outliner_** there is a selection set called **"Joints"** it may be called **"Player_Rig:Joints"** in some animation scenes due to inheriting the namespace of the referenced rig file. Check out Step 2 to get rid of this. Right-click this set and click **"Select Set Members"**. This will select all of the deformer joints in the scene.
 
 ![step 2](https://user-images.githubusercontent.com/69413458/166198664-808f1bc0-629f-48df-950f-5d88ccc6d764.PNG)
 
-## Step 4
+## Step 4. Bake the Animation into the Joints
 With the joints selected, go to **_Edit_** at the top of the screen, **_Keys_**, and finally **_Bake Simulation_**. This will bake the animation into the joints themselves and create a keyframe on every frame on the timeline. We are doing this to make sure that the animation is played properly in Unity and let us easily export the animation without the controller objects we used to animate the character cluttering the project.
 
 ![step 3](https://user-images.githubusercontent.com/69413458/166200564-e3df43cd-fd71-49ef-9550-9b3fe9dd69d0.PNG)
 
-## Step 5
+## Step 5. Export the Animation as an FBX
 Now that the animation is baked, we can export it. Make sure the joints are still selected, if not then repeat Step 3. Go to **_File_** and **_Game Exporter_**.
 
 ![step 4](https://user-images.githubusercontent.com/69413458/166200763-33090281-b2b9-4fbb-b4ef-0774380ef39c.PNG)
