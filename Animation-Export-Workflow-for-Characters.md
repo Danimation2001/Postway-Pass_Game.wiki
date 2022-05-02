@@ -31,3 +31,5 @@ Now that the animation is baked, we can export it. Make sure the joints are stil
 ![step 4](https://user-images.githubusercontent.com/69413458/166200763-33090281-b2b9-4fbb-b4ef-0774380ef39c.PNG)
 
 In this window we want to click the *"Animation Clips"* tab because we are exporting an animation and we don't really want the mesh to be exported as well. In the drop down near the top we want to choose *"Export Selection"*. The *"Animation Clips"* section is where you choose the animation name and frame range. We are doing one animation per scene so we should only have one animation clip. Click the *+*, name the animation and declare the frame range the animation uses. The file type should be *"Binary"* and the FBX version should be *"2018"* or newer, I use "*2020*" so I recommend we all do. The rest of the settings are dependant on the animation. Keep *"Bake Animation"* ticked and the file should be saved in the *"Player"* folder inside the *"Models > FBX"* directory.
+
+![step 5](https://user-images.githubusercontent.com/69413458/166201888-bad2fa99-f00e-4bd4-b03e-90294a363c42.PNG)
