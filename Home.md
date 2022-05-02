@@ -8,9 +8,9 @@
 * [Game Design](https://github.com/Danimation2001/Postway-Pass_Game/wiki/Game-Design)
 * [Aesthetics](https://github.com/Danimation2001/Postway-Pass_Game/wiki/Aesthetics)
 * [Style Guides](https://github.com/Danimation2001/Postway-Pass_Game/wiki/Style-Guides)
+* [Game Assets](https://github.com/Danimation2001/Postway-Pass_Game/wiki/Game-Assets)
 
 ### Technical Documentation
-* [Game Assets](https://github.com/Danimation2001/Postway-Pass_Game/wiki/Game-Assets)
 * [Animation Export Workflow](https://github.com/Danimation2001/Postway-Pass_Game/wiki/Animation-Export-Workflow-for-Characters)
 * [File Naming Standards](https://github.com/Danimation2001/Postway-Pass_Game/wiki/File-Naming-Standards)
 * [Coding Standards](https://github.com/Danimation2001/Postway-Pass_Game/wiki/Coding-Standards)
