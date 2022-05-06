@@ -26,4 +26,7 @@ Players will encounter enemies throughout the level that will trigger a turn-bas
 
 
 # Level & Map Design
-Map levels are designed around the four seasons: Winter, Spring, Summer, Autumn. Props and aesthetics are designed with this theme in mind 
+Map levels are designed around the four seasons: Winter, Spring, Summer and Autumn. Props and aesthetics are designed with this theme in mind. The first testing level is focused around the Autumn season, with trees coloured in bright oranges, reds and yellows. The enemies are inspired by the Autumn motif with the similar autumn colour palette.
+
+
+The maps for each level are set up in a maze and jungle gym type layout, where players have to navigate around the map to figure out where they should go next. There are various floating islands and the player must find a way to travel to the next island. The islands are connected via tower bridges or platforms. Various barriers make transversing the map difficult and provide a level of difficulty for the player. For example, platforming across islands and across towers is a skillful task and if the player does not plan accordingly they will fall and die. Enemies are spread randomly throughout the map and are often 'protecting' the mail that needs to be collected. For players to be able to collect the mail they first need to defeat the enemy. 
