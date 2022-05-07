@@ -1,6 +1,6 @@
 ✒️ under construction subject to change ✒️
 
-> to add list of assets needed for a build of the game 
+This page details the list of assets needed for a build of the game 
 
 ## Scenes
 - Main Menu Scene
@@ -17,16 +17,23 @@
 - Enemy
 
 ### Props
-- Trees
+- Bridges
+- Foliage
+- Ink Crystal Collectables (Potions)
 - Log
+- Mail Collectables
+- Mailbox Checkpoint
 - Mushrooms
 - Pillars
-- Signpost
-- Mailbox Checkpoint
-- Collectable Mail
-- 'Ink' Refills 
 - Rocks
-- Foliage
+- Signpost
+- Towers
+- Trees
+
+### Shaders
+- Toon Shader Standard
+- Toon Shader Spectral
+- Stylized Water Shader
 
 
  
