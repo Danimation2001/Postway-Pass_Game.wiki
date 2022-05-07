@@ -78,6 +78,7 @@ Similar to the player and NPCs, Enemies follow a chibi based proportion style. O
 
 # Environments and Props
 Environment style is heavily stylised with simplistic shapes. Focuses on top heavy designs to make the silhouette easy to read and identifiable. The props within the environments are  blocky and round with occasional sharp edges, to help reinforce the cute but moody aesthetic of our game.
+
 <img width="529" alt="Screen Shot 2022-05-08 at 2 49 51 am" src="https://user-images.githubusercontent.com/101618668/167267908-a929270b-433f-4fec-83b6-5ea7dac6c8c9.png">
 
 
