@@ -1,5 +1,3 @@
-✒️ under construction subject to change ✒️
-
 
 # General Aesthetics 
 Postway Pass is a game set in a neo-fantasy world full of spirits and mysterious creatures. The lighting is dark and mysterious with tints of bright cool toned colours like blue and purple.  Each level is centred around a specific season and all of the enemies and assets within that level are indicative of the season. Sprits' glow, giving a stark contrast to the moody atmosphere of the game. The game follows a cute but mysterious art style, showcasing characters in a moody atmosphere but with rounded shape language. Games with a similar art style include Hollow Knight, Journey, Night in the Woods, Balan Wonderworld and Animal Crossing: New Horizons. 
@@ -7,10 +5,16 @@ Postway Pass is a game set in a neo-fantasy world full of spirits and mysterious
 # Colour Palettes
 
 The colour palette of Postway Pass consists of more cool toned colours, with deep purples and deep blues. To appear to the mysterious side, deep toned colours will be used predominantly with only subtle accents and pops in bright neon colours for elements that are glowing, such as eyes or the mail collectables. Each season 'level' will have it's own colour palette but will still fit within the moody and mysterious colour scheme of the game.
+* Summer: green/yellow-ish hues
+* Autumn: warm orange hues, with the bright/neon-ish orange as an accent colour for the trees, in sunset lighting
+* Winter: blue/purple hues in nighttime, patches of green grass present
+* Spring:same as summer but with peach pink hues
+
 
 Colour Palette (Autumn Level)
 ![Colours](https://user-images.githubusercontent.com/101618668/167267377-6223b3d9-3403-412d-9527-1928b54aea6d.png)
 
+<img width="546" alt="Screen Shot 2022-05-08 at 2 39 23 am" src="https://user-images.githubusercontent.com/101618668/167267546-69c5a998-687a-4d02-b3fe-b6c785677204.png">
 
 
 # Themes
@@ -37,4 +41,42 @@ Following up with the shape language, height is also important to keep consisten
 * Player and NPCs are same height besides big owl NPC (to still be decided)
 ![Screen Shot 2022-04-20 at 10 45 36 pm](https://user-images.githubusercontent.com/101618668/164257576-8c715953-3a3d-43a5-8327-27576621af87.png)
 ![Screen Shot 2022-04-20 at 10 46 00 pm](https://user-images.githubusercontent.com/101618668/164257676-1f72ada5-0254-4a56-9a38-7b14ad59b217.png)
+
+# Lineart & Shading Style
+The game uses a lineless toon shader with simple gradient textures on each of the objects, to reinforce the cute and simple aesthetics of the game. 
+
+<img width="701" alt="Screen Shot 2022-05-08 at 2 42 33 am" src="https://user-images.githubusercontent.com/101618668/167267632-1c41ead6-164a-47b6-8ff8-acaa98b0721b.png">
+
+# Art Style Inspiration 
+Overall art style has a moody and adventurous vibe in contrast with mysterious and cute player/NPCs and enemies. 
+ 
+Art style is a combination of:
+
+* ACNH (Animal Crossing New Horizons) - stylisation, scaling, item icons
+* Night in the Woods - colour palette
+* Journey - atmosphere/mood
+* Hollow Knight - enemy design
+* Balan Wonderworld - enemy design
+* Hob - World Building, Level Design and Colour
+
+Art style inspiration:
+<img width="621" alt="Screen Shot 2022-05-08 at 2 43 11 am" src="https://user-images.githubusercontent.com/101618668/167267746-a80b7226-7f16-49ca-93ec-61469da3659c.png">
+
+# Player and NPC Style
+Player art style follows the proportions of a chibi but with longer limbs. Style is very simple with stylistic proportions. To make up for the simplicity the outfit is more detailed in comparison. For example, our player character Ollie has a short, rounded shaped body with detailed clothing including gold embellishments along the lining of his coat and hat.
+ 
+Player and NPC inspiration:
+<img width="412" alt="Screen Shot 2022-05-08 at 2 44 53 am" src="https://user-images.githubusercontent.com/101618668/167267743-3251c6b8-b3be-42ec-b874-8374818c9e4f.png">
+
+# Enemies 
+Similar to the player and NPCs, Enemies follow a chibi based proportion style. Our enemies are known as sapling spirits, who appear like ghosts but have seasonal touches like leaves on their head and seasonal colour palettes. 
+
+<img width="453" alt="Screen Shot 2022-05-08 at 2 48 23 am" src="https://user-images.githubusercontent.com/101618668/167267850-14611cea-f4fe-48cb-9e0a-2c8fbf1e0564.png">
+
+# Environments and Props
+Environment style is heavily stylised with simplistic shapes. Focuses on top heavy designs to make the silhouette easy to read and identifiable. The props within the environments are  blocky and round with occasional sharp edges, to help reinforce the cute but moody aesthetic of our game.
+<img width="529" alt="Screen Shot 2022-05-08 at 2 49 51 am" src="https://user-images.githubusercontent.com/101618668/167267908-a929270b-433f-4fec-83b6-5ea7dac6c8c9.png">
+
+
+
 
