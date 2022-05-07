@@ -1,8 +1,8 @@
 # Program
-###MAYA: 2022.3
+### MAYA: 2022.3
 Used for modelling and animating assets
 
-###ZBrush: 2022
+### ZBrush: 2022
 Used for character and asset sculpting
 
 ### Photoshop: 2019 or Above
