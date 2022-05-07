@@ -10,7 +10,7 @@
 
 # Enemies
 
-![IMG_1878](https://user-images.githubusercontent.com/101615171/167270931-55e00fdb-3a78-41a2-b187-07d9a5526205.png)
+![IMG_1878](https://user-images.githubusercontent.com/101615171/167270968-1e8cb4ed-f9fb-40da-b980-add05fdafe3e.png)
 
 # Environment & World-Building 
 
