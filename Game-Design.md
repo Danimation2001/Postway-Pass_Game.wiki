@@ -1,4 +1,3 @@
-✒️under construction subject to change ✒️
 
 # Overview 
 **_Postway Pass_** is a 3rd-person 3D action exploration game with a groovy twist! The main gameplay is centered around exploring each level to find and retrieve lost mail scattered around while encountering various foes along the way. The player plays as Ollie, half owl-half cat creature who works at a post office.
