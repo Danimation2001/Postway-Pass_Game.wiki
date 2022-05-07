@@ -9,8 +9,8 @@
 <img width="720" alt="Screen Shot 2022-05-08 at 3 05 51 am" src="https://user-images.githubusercontent.com/101618668/167268430-e48954e2-6192-4627-b29f-5797408a279a.png">
 
 # Enemies
-![IMG_1878](https://user-images.githubusercontent.com/101615171/167270871-4b955bdc-26bd-4af7-a1e1-214829888832.png)
 
+![IMG_1878](https://user-images.githubusercontent.com/101615171/167270931-55e00fdb-3a78-41a2-b187-07d9a5526205.png)
 
 # Environment & World-Building 
 
