@@ -60,12 +60,15 @@ Art style is a combination of:
 * Hob - World Building, Level Design and Colour
 
 Art style inspiration:
+
 <img width="621" alt="Screen Shot 2022-05-08 at 2 43 11 am" src="https://user-images.githubusercontent.com/101618668/167267746-a80b7226-7f16-49ca-93ec-61469da3659c.png">
 
 # Player and NPC Style
 Player art style follows the proportions of a chibi but with longer limbs. Style is very simple with stylistic proportions. To make up for the simplicity the outfit is more detailed in comparison. For example, our player character Ollie has a short, rounded shaped body with detailed clothing including gold embellishments along the lining of his coat and hat.
  
 Player and NPC inspiration:
+
+
 <img width="412" alt="Screen Shot 2022-05-08 at 2 44 53 am" src="https://user-images.githubusercontent.com/101618668/167267743-3251c6b8-b3be-42ec-b874-8374818c9e4f.png">
 
 # Enemies 
