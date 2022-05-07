@@ -49,3 +49,7 @@ Map levels are designed around the four seasons: Winter, Spring, Summer and Autu
 
 
 The maps for each level are set up in a maze and jungle gym type layout, where players have to navigate around the map to figure out where they should go next. There are various floating islands and the player must find a way to travel to the next island. The islands are connected via tower bridges or platforms. Various barriers make transversing the map difficult and provide a level of difficulty for the player. For example, platforming across islands and across towers is a skillful task and if the player does not plan accordingly they will fall and die. Enemies are spread randomly throughout the map and are often 'protecting' the mail that needs to be collected. For players to be able to collect the mail they first need to defeat the enemy. 
+
+# Project Scope
+## Semester 1
+Semester One will be spent building a foundation for the game. Basic things such as getting mechanics working, creating a foundational combat system, simple 3d models and simple world layout will be the core objectives for first semester. By the end of the semester, the final product will be a Minimum Viable Product (MVP) that is most importantly, functional. The second semester will be spent tweaking and polishing the game but the first semester is really focused on creating a working prototype. 
