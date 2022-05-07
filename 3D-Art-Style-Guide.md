@@ -1,4 +1,4 @@
-# Program
+# Programs
 ### MAYA: 2022.3
 Used for modelling and animating assets
 
