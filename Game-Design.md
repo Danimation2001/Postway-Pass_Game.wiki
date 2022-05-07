@@ -19,8 +19,7 @@ Postway Pass is set in a neo-futuristic world with creatures and spirits roaming
 
 ## Ink / Health 
 The parameter **_Ink_** functions as both the player's health bar and a resource to manage as combat skills rely on it as a form of "mana". During combat the ink bar will deplete by a small amount whenever the player selects an ability during their ***attack*** phase, and damage dealt by enemies will also deplete it. Players may replenish their ink bar during combat with ink crystals that serve as "potions". These crystals can be found and collected out of combat in the overworld while exploring. 
-
-<img width="293" alt="Screen Shot 2022-05-08 at 2 20 12 am" src="https://user-images.githubusercontent.com/101618668/167266935-9b6d8e1c-4e1a-457b-bd3b-e62710967d18.png">
+<img width="293" alt="Ink" src="https://user-images.githubusercontent.com/101618668/167266955-2593ec1a-27b2-4fd7-b38b-aeae8ba34973.png">
 
 ## Mail
 
