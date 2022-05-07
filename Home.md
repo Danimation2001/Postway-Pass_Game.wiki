@@ -7,7 +7,6 @@
 ### Design Documentation
 * [Game Design](https://github.com/Danimation2001/Postway-Pass_Game/wiki/Game-Design)
 * [Aesthetics](https://github.com/Danimation2001/Postway-Pass_Game/wiki/Aesthetics)
-* [Style Guides](https://github.com/Danimation2001/Postway-Pass_Game/wiki/Style-Guides)
 * [Game Assets](https://github.com/Danimation2001/Postway-Pass_Game/wiki/Game-Assets)
 
 ### Technical Documentation
