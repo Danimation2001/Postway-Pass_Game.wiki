@@ -1,14 +1,23 @@
-✒️ under construction subject to change ✒️
-> indicates areas to be filled by others 
+# Program
+###MAYA: 2022.3
+Used for modelling and animating assets
+
+###ZBrush: 2022
+Used for character and asset sculpting
+
+### Photoshop: 2019 or Above
+Used for texturing and concept art
+
+### Substance Painter
+Used for texturing 
 
 # Modelling Standards
-> style , polycount etc 
+
+## Polycount
 
 - **Characters**
 
 For the main character, a polycount of 4,000 is in effect for the base character without any extra added items (items such as the main character's bag, possible pen when not in combat, and clothing). With these items the polycount roughly 6,000. The in-combat pen that the main character uses is NOT included in this polycount. Characters that hold the same amount of value as the player are confined to the same rules.
- 
-NPCs that are not counted as an enemy, the base of 4,000 for the polycount is still in effect, although clothing is added into this poly count and a maximum of 6,000 for the polycount (give or take 10%) is in place.
 
 The ghost/spirit enemies that the player will be encountering have between 1,000 and 2,000 for the polycount (give or take 50%) due to their simpler nature and designs.
 
@@ -30,4 +39,4 @@ Objects under this title reflect the polycount and rules of those in ‘Other Ob
 # Texturing Standards
 > texture sizes , texture maps etc 
 
-Texture sizes are 1028 x 1028 and all individual items (eg. Hat, Bag, Shoes, etc) have their own UV map for ease of texturing. Some exceptions have been made for items that are tight and well unwrapped.  
+Texture sizes are 1024 x 1024 and all individual items (eg. Hat, Bag, Shoes, etc) have their own UV map for ease of texturing. Some exceptions have been made for items that are tight and well unwrapped.  
