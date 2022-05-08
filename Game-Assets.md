@@ -1,5 +1,3 @@
-✒️ under construction subject to change ✒️
-
 This page holds the list of assets needed for ***Postway Pass***. 
 
 ***
