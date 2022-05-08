@@ -33,7 +33,7 @@ Following up with the shape language, height is also important to keep consisten
 
 * For trees and enemies, the design has to be top heavy (emphasis on the top half of the body) 
 * Objects/environment props will be smaller than the player
-* Player and NPCs are same height besides big owl NPC
+* Player and NPCs are same height besides Wilbur the Elden Owl
 
 ![2](https://user-images.githubusercontent.com/62206263/167292943-7b61e57a-f8c2-499b-8d44-0d1cf659ae1f.png)
 ![3](https://user-images.githubusercontent.com/62206263/167293321-e0b4e4f7-93d5-4100-9fc3-1e0891710974.png)
