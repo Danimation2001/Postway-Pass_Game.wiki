@@ -1,4 +1,3 @@
-
 # General Aesthetics 
 Postway Pass is a game set in a neo-fantasy world full of spirits and mysterious creatures. The lighting is dark and mysterious with tints of bright cool toned colours like blue and purple.  Each level is centred around a specific season and all of the enemies and assets within that level are indicative of the season. Sprits' glow, giving a stark contrast to the moody atmosphere of the game. The game follows a cute but mysterious art style, showcasing characters in a moody atmosphere but with rounded shape language. Games with a similar art style include Hollow Knight, Journey, Night in the Woods, Balan Wonderworld and Animal Crossing: New Horizons. 
 
@@ -16,8 +15,9 @@ Colour Palette (Autumn Level)
 
 <img width="546" alt="Screen Shot 2022-05-08 at 2 39 23 am" src="https://user-images.githubusercontent.com/101618668/167267546-69c5a998-687a-4d02-b3fe-b6c785677204.png">
 
+# Moodboard
+![moodboard](https://user-images.githubusercontent.com/62206263/167289931-5363f0f2-29da-49f9-95a0-72a1ad9cf309.png)
 
-# Themes
 
 # Shape Language 
 The shape language of Postway Pass is heavily stylised to make up for its simplicity. This is demonstrated by stretching, pulling and bending certain aspects of the shape to achieve a stylised look and a strong silhouette. Below is an example comparing basic shapes and how to apply exaggerated features. Focus on the edges by stretching and pulling where necessary to create a nice contrast from the other edges that may be more curved and soft. Most cases stylised looks are asymmetrical, but can be symmetrical as well depending on the object and the desired look.
