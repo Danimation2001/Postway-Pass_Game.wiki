@@ -64,11 +64,10 @@ Player art style follows the proportions of a chibi but with longer limbs. Style
  
 Player and NPC inspiration:
 
-
 <img width="412" alt="Screen Shot 2022-05-08 at 2 44 53 am" src="https://user-images.githubusercontent.com/101618668/167267743-3251c6b8-b3be-42ec-b874-8374818c9e4f.png">
 
 # Enemies 
-Similar to the player and NPCs, Enemies follow a chibi based proportion style. Our enemies are known as sapling spirits, who appear like ghosts but have seasonal touches like leaves on their head and seasonal colour palettes. 
+Similar to the player and NPCs, Enemies follow a chibi based proportion style. Our enemies are known as sapling spirits, who appear like ghosts but have seasonal touches like leaves on their head and seasonal colour palettes. Enemies have masks with different eye variations to broaden the various types of enemies for the player to encounter.
 
 <img width="453" alt="Screen Shot 2022-05-08 at 2 48 23 am" src="https://user-images.githubusercontent.com/101618668/167267850-14611cea-f4fe-48cb-9e0a-2c8fbf1e0564.png">
 
