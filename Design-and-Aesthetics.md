@@ -38,13 +38,13 @@ Following up with the shape language, height is also important to keep consisten
 
 * For trees and enemies, the design has to be top heavy (emphasis on the top half of the body) 
 * Objects/environment props will be smaller than the player
-* Player and NPCs are same height besides big owl NPC (to still be decided)
+* Player and NPCs are same height besides big owl NPC
 ![Screen Shot 2022-04-20 at 10 45 36 pm](https://user-images.githubusercontent.com/101618668/164257576-8c715953-3a3d-43a5-8327-27576621af87.png)
 ![Screen Shot 2022-04-20 at 10 46 00 pm](https://user-images.githubusercontent.com/101618668/164257676-1f72ada5-0254-4a56-9a38-7b14ad59b217.png)
 
 # Lineart & Shading Style
-The game uses a lineless toon shader with simple gradient textures on each of the objects, to reinforce the cute and simple aesthetics of the game. 
-
+The game uses a lineless toon shader with simple gradient textures on each of the objects, to reinforce the cute and simple aesthetics of the game. The shading colour consists purple and blue hues to appear more soft. Lineart is only present to stylised certain features that may be lost in translation 
+with the lineless toon shader. Other considerations taken into account is particular material such as gold that must be completely hand drawn.
 <img width="701" alt="Screen Shot 2022-05-08 at 2 42 33 am" src="https://user-images.githubusercontent.com/101618668/167267632-1c41ead6-164a-47b6-8ff8-acaa98b0721b.png">
 
 # Art Style Inspiration 
