@@ -9,7 +9,6 @@ The colour palette of Postway Pass consists of more cool toned colours, with dee
 * Winter: blue/purple hues in nighttime, patches of green grass present
 * Spring:same as summer but with peach pink hues
 
-Colour Palette (Autumn Level)
 ![1](https://user-images.githubusercontent.com/62206263/167291434-68e2c9a2-83f6-484f-b92a-71a1f38a95a9.png)
 
 # Moodboard
