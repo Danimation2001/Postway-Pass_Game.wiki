@@ -41,7 +41,8 @@ Following up with the shape language, height is also important to keep consisten
 # Lineart & Shading Style
 The game uses a lineless toon shader with simple gradient textures on each of the objects, to reinforce the cute and simple aesthetics of the game. The shading colour consists purple and blue hues to appear more soft. Lineart is only present to stylised certain features that may be lost in translation 
 with the lineless toon shader. Other considerations taken into account is particular material, such as gold, that must be completely hand drawn.
-<img width="701" alt="Screen Shot 2022-05-08 at 2 42 33 am" src="https://user-images.githubusercontent.com/101618668/167267632-1c41ead6-164a-47b6-8ff8-acaa98b0721b.png">
+
+![1414](https://user-images.githubusercontent.com/62206263/167302141-9eecf7f7-1e1f-4627-afa9-07bb38cd3dda.png)
 
 # Art Style Inspiration 
 Overall art style has a moody and adventurous vibe in contrast with mysterious and cute player/NPCs and enemies. 
@@ -57,24 +58,25 @@ Art style is a combination of:
 
 Art style inspiration:
 
-<img width="621" alt="Screen Shot 2022-05-08 at 2 43 11 am" src="https://user-images.githubusercontent.com/101618668/167267746-a80b7226-7f16-49ca-93ec-61469da3659c.png">
+![1010](https://user-images.githubusercontent.com/62206263/167302020-14ca71a0-7858-4fe1-b1f3-130c6042c920.png)
 
 # Player and NPC Style
 Player art style follows the proportions of a chibi but with longer limbs. Style is very simple with stylistic proportions. To make up for the simplicity the outfit is more detailed in comparison. For example, our player character Ollie has a short, rounded shaped body with detailed clothing including gold embellishments along the lining of his coat and hat.
  
 Player and NPC inspiration:
 
-<img width="412" alt="Screen Shot 2022-05-08 at 2 44 53 am" src="https://user-images.githubusercontent.com/101618668/167267743-3251c6b8-b3be-42ec-b874-8374818c9e4f.png">
+![1111](https://user-images.githubusercontent.com/62206263/167302042-b5376758-1c8c-48e1-8f61-07358f19d197.png)
 
 # Enemies 
 Similar to the player and NPCs, Enemies follow a chibi based proportion style. Our enemies are known as sapling spirits, who appear like ghosts but have seasonal touches like leaves on their head and seasonal colour palettes. Enemies have masks with different eye variations to broaden the various types of enemies for the player to encounter.
 
-<img width="453" alt="Screen Shot 2022-05-08 at 2 48 23 am" src="https://user-images.githubusercontent.com/101618668/167267850-14611cea-f4fe-48cb-9e0a-2c8fbf1e0564.png">
+![1515](https://user-images.githubusercontent.com/62206263/167302112-4e707ace-7569-4e98-987e-1362ad005c07.png)
 
 # Environments and Props
 Environment style is heavily stylised with simplistic shapes. Focuses on top heavy designs to make the silhouette easy to read and identifiable. The props within the environments are blocky and round with occasional sharp edges, to help reinforce the cute but moody aesthetic of our game. 
 
-<img width="529" alt="Screen Shot 2022-05-08 at 2 49 51 am" src="https://user-images.githubusercontent.com/101618668/167267908-a929270b-433f-4fec-83b6-5ea7dac6c8c9.png">
+![1313](https://user-images.githubusercontent.com/62206263/167302122-a58c4dc6-9ea7-4fcc-81fa-0d2acd86ec71.png)
+
 
 
 
