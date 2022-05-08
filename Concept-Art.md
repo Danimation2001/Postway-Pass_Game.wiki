@@ -7,8 +7,8 @@
 ![44](https://user-images.githubusercontent.com/62206263/167297705-5729fd85-bcac-4a94-aa1e-1e524e4a4146.png)
 
 # Props and Assets
+![55](https://user-images.githubusercontent.com/62206263/167298347-b0a8e8ac-0255-4531-912f-c0f89bd49a4f.png)
 
-<img width="720" alt="Screen Shot 2022-05-08 at 3 05 51 am" src="https://user-images.githubusercontent.com/101618668/167268430-e48954e2-6192-4627-b29f-5797408a279a.png">
 
 # Enemies
 
