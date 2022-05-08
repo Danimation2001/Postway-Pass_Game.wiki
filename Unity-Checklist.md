@@ -13,6 +13,11 @@ This page details the list of assets needed for a build of the game
 - Player
 - Enemy
 
+### Systems
+- Game Manager
+- Scene Loader
+- Pause Menu
+
 ### Props
 - Bridges
 - Foliage
