@@ -10,8 +10,10 @@
 ![55](https://user-images.githubusercontent.com/62206263/167298347-b0a8e8ac-0255-4531-912f-c0f89bd49a4f.png)
 
 # Enemies
-![66](https://user-images.githubusercontent.com/62206263/167299998-278dd98a-c64f-4f70-b786-aab52d313f76.png)
+![66](https://user-images.githubusercontent.com/62206263/167300390-c69d719b-5de4-469d-8a8f-cf45c0b77e82.png)
+
 
 # Environment & World-Building 
+![77](https://user-images.githubusercontent.com/62206263/167300381-4ae134ce-81d8-4e9e-baac-25a78e4a9521.png)
 
 
