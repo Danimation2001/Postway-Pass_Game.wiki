@@ -1,5 +1,3 @@
-✒️ under construction subject to change ✒️
-
 This page details the list of assets needed for a build of the game 
 
 ## Scenes
