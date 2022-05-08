@@ -41,6 +41,9 @@ This is a script that controls many UI elements in the scene to make sure they d
 ### Beat System
 This object and script is a child of the "Beat Cam", a camera that overlays the various sprites used for the rhythm combat mechanics onto the screen. The **_Beat System_** controls all aspects of of this mechanic such as where to spawn notes, beat patterns for both the player and enemy, and various animation systems associated with them.
 
+### Game Over
+This is a canvas that is placed in the combat scene. It displays all elements for the game over screen and controls what the player can do next. The "retry" button will reload the last overworld scene the player was in with most of their previous progress removed such as their position, defeated enemies, and collectables. The "quit" button loads back to the main menu scene.
+
 # Pause Menu
 This is a canvas prefab that contains the pause menu that appears when pressing the pause button. It sets the game's scaled time to 0, freezing it whilst the menu is open.
 
