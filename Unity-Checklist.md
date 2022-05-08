@@ -4,11 +4,8 @@ This page details the list of assets needed for a build of the game
 
 ## Scenes
 - Main Menu Scene
-- Level Season
+- Level Scene
 - Battle Scene
-- Game Over Scene
-- Pause Scene
-
 
 ## Prefabs
 
@@ -33,6 +30,7 @@ This page details the list of assets needed for a build of the game
 ### Shaders
 - Toon Shader Standard
 - Toon Shader Spectral
+- Toon Shader Transparent
 - Stylized Water Shader
 
 
