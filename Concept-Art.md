@@ -4,9 +4,7 @@
 ![33](https://user-images.githubusercontent.com/62206263/167294661-6f9cbdd2-038d-4366-aa9c-e6deffdcb5e0.png)
 
 # Boss (Wilbur the Elden Owl)
-<img width="808" alt="Screen Shot 2022-05-08 at 3 03 23 am" src="https://user-images.githubusercontent.com/101618668/167268331-18f802a1-dfd7-48f5-9265-3dc7a566ace9.png">
-![44](https://user-images.githubusercontent.com/62206263/167297666-749e4d85-8b63-4d7c-9c44-48efa25eb9e0.png)
-
+![44](https://user-images.githubusercontent.com/62206263/167297705-5729fd85-bcac-4a94-aa1e-1e524e4a4146.png)
 
 # Props and Assets
 
