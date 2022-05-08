@@ -36,7 +36,7 @@ Following up with the shape language, height is also important to keep consisten
 * Player and NPCs are same height besides big owl NPC
 
 ![2](https://user-images.githubusercontent.com/62206263/167292943-7b61e57a-f8c2-499b-8d44-0d1cf659ae1f.png)
-![Screen Shot 2022-04-20 at 10 46 00 pm](https://user-images.githubusercontent.com/101618668/164257676-1f72ada5-0254-4a56-9a38-7b14ad59b217.png)
+![3](https://user-images.githubusercontent.com/62206263/167293321-e0b4e4f7-93d5-4100-9fc3-1e0891710974.png)
 
 # Lineart & Shading Style
 The game uses a lineless toon shader with simple gradient textures on each of the objects, to reinforce the cute and simple aesthetics of the game. The shading colour consists purple and blue hues to appear more soft. Lineart is only present to stylised certain features that may be lost in translation 
