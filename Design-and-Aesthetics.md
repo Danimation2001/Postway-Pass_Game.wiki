@@ -12,7 +12,8 @@ The colour palette of Postway Pass consists of more cool toned colours, with dee
 
 Colour Palette (Autumn Level)
 ![Colours](https://user-images.githubusercontent.com/101618668/167267377-6223b3d9-3403-412d-9527-1928b54aea6d.png)
-![1](https://user-images.githubusercontent.com/62206263/167291316-6c9fd893-5c5d-400c-8088-5f05160f3735.png)
+![1](https://user-images.githubusercontent.com/62206263/167291434-68e2c9a2-83f6-484f-b92a-71a1f38a95a9.png)
+
 
 
 
