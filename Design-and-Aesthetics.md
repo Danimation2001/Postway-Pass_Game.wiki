@@ -26,6 +26,7 @@ Good example of applying the stylised look is trees:
 * Leaves are more on the blockiness side tied with stylized shapes to have easy-to-read silhouettes
 
 ![Screen Shot 2022-04-20 at 10 44 09 pm](https://user-images.githubusercontent.com/101618668/164257283-f7c9fa5c-7a0a-4cf9-a1ff-89b3d34a657c.png)
+![1 5](https://user-images.githubusercontent.com/62206263/167293186-c7928b03-ea8e-46cb-ba0c-53d56e89bc6e.png)
 
 # Height Comparison
 
