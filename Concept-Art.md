@@ -9,10 +9,8 @@
 # Props and Assets
 ![55](https://user-images.githubusercontent.com/62206263/167298347-b0a8e8ac-0255-4531-912f-c0f89bd49a4f.png)
 
-
 # Enemies
-
-![IMG_1878](https://user-images.githubusercontent.com/101615171/167270968-1e8cb4ed-f9fb-40da-b980-add05fdafe3e.png)
+![66](https://user-images.githubusercontent.com/62206263/167299998-278dd98a-c64f-4f70-b786-aab52d313f76.png)
 
 # Environment & World-Building 
 
