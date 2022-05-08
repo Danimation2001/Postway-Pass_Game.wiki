@@ -44,7 +44,7 @@ Following up with the shape language, height is also important to keep consisten
 
 # Lineart & Shading Style
 The game uses a lineless toon shader with simple gradient textures on each of the objects, to reinforce the cute and simple aesthetics of the game. The shading colour consists purple and blue hues to appear more soft. Lineart is only present to stylised certain features that may be lost in translation 
-with the lineless toon shader. Other considerations taken into account is particular material such as gold that must be completely hand drawn.
+with the lineless toon shader. Other considerations taken into account is particular material, such as gold, that must be completely hand drawn.
 <img width="701" alt="Screen Shot 2022-05-08 at 2 42 33 am" src="https://user-images.githubusercontent.com/101618668/167267632-1c41ead6-164a-47b6-8ff8-acaa98b0721b.png">
 
 # Art Style Inspiration 
@@ -77,7 +77,7 @@ Similar to the player and NPCs, Enemies follow a chibi based proportion style. O
 <img width="453" alt="Screen Shot 2022-05-08 at 2 48 23 am" src="https://user-images.githubusercontent.com/101618668/167267850-14611cea-f4fe-48cb-9e0a-2c8fbf1e0564.png">
 
 # Environments and Props
-Environment style is heavily stylised with simplistic shapes. Focuses on top heavy designs to make the silhouette easy to read and identifiable. The props within the environments are  blocky and round with occasional sharp edges, to help reinforce the cute but moody aesthetic of our game.
+Environment style is heavily stylised with simplistic shapes. Focuses on top heavy designs to make the silhouette easy to read and identifiable. The props within the environments are blocky and round with occasional sharp edges, to help reinforce the cute but moody aesthetic of our game. 
 
 <img width="529" alt="Screen Shot 2022-05-08 at 2 49 51 am" src="https://user-images.githubusercontent.com/101618668/167267908-a929270b-433f-4fec-83b6-5ea7dac6c8c9.png">
 
