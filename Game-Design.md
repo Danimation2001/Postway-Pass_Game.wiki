@@ -2,8 +2,6 @@
 # Overview 
 **_Postway Pass_** is a 3rd-person 3D action exploration game with a groovy twist! The main gameplay is centered around exploring each level to find and retrieve lost mail scattered around while encountering various foes along the way. The player plays as Ollie, half owl-half cat creature who works at a post office.
 
-# The first 5 minute experience 
-
 
 # Design Pillars
 1. Go at your own pace
@@ -54,3 +52,11 @@ The maps for each level are set up in a maze and jungle gym type layout, where p
 # Project Scope
 ## Semester 1
 Semester One will be spent building a foundation for the game. Basic things such as getting mechanics working, creating a foundational combat system, simple 3D models and simple world layout will be the core objectives for first semester. By the end of the semester, the final product will be a Minimum Viable Product (MVP) that is most importantly, functional. The second semester will be spent tweaking and polishing the game but the first semester is really focused on creating a working prototype. 
+
+# The first 5 minute experience 
+
+Upon starting up _**Postway Pass_**, players will be greeted by the Title screen that also serves as the Main Menu where they can choose to start playing. Once past the title screen an introductory cutscene will be played in the form of a rolling comic strip, introducing the main protagonist they will play as, Ollie. They will then be dropped into the setting of the main Post Office which is narratively where Ollie works but also serves and functions as a level selection hub. After a brief conversation with the boss, the player will be free to select the first level and begin playing. These few introductory scenes should take no longer than a minute once the player has progressed past the title screen. 
+
+Dropping into the first level, the player will notice they are standing on an island floating in the sky and many others littering the surrounding area and in the distance, partially obscured by clouds. Once the player walks around the starting area of the level, they will quickly find that they are able to jump, which will serve as the main mechanic that will allow them to traverse across the many floating islands. The beginning spawn island is a small area with a couple floating stepping stones on the edge and beyond which is the first indicator that the player must use them to progress. The next minute will be spent performing the first stages of platforming that is presented until they reach the next island. In this time, the player may make mistakes while jumping which will engage them to click the jump button quicker, which would trigger the Double Jump and allow them to jump multiple times in succession and help them overcome specific obstacles. 
+
+The main goal of the game is to explore to find and retrieve lost mail in which the mail collectable object is introduced to players by having a subtle glow, inviting players to approach it. While there are combat elements, the core gameplay is centred around exploration which would encompass the majority of the five minute experience, the players taking their time to enjoy the scenery and reach new heights. Being able to see other floating islands as well as strange looking creatures in the distance would be the main elements that would draw the player in curiosity and prompt them to continue playing past the five minute mark. 
