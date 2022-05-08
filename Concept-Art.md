@@ -1,9 +1,9 @@
-# Ollie (Player)
+# Player (Ollie)
 ![11](https://user-images.githubusercontent.com/62206263/167294629-563184b8-bbd3-43a4-84ec-ef0b2d5c874a.png)
 ![22](https://user-images.githubusercontent.com/62206263/167294657-2e3068a0-68ae-4099-a198-c20b2605be00.png)
 ![33](https://user-images.githubusercontent.com/62206263/167294661-6f9cbdd2-038d-4366-aa9c-e6deffdcb5e0.png)
 
-# Owl Boss
+# Boss (Wilbur the Elden Owl)
 <img width="808" alt="Screen Shot 2022-05-08 at 3 03 23 am" src="https://user-images.githubusercontent.com/101618668/167268331-18f802a1-dfd7-48f5-9265-3dc7a566ace9.png">
 
 # Props and Assets
