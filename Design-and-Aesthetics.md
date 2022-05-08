@@ -34,6 +34,7 @@ Following up with the shape language, height is also important to keep consisten
 * For trees and enemies, the design has to be top heavy (emphasis on the top half of the body) 
 * Objects/environment props will be smaller than the player
 * Player and NPCs are same height besides big owl NPC
+
 ![Screen Shot 2022-04-20 at 10 45 36 pm](https://user-images.githubusercontent.com/101618668/164257576-8c715953-3a3d-43a5-8327-27576621af87.png)
 ![Screen Shot 2022-04-20 at 10 46 00 pm](https://user-images.githubusercontent.com/101618668/164257676-1f72ada5-0254-4a56-9a38-7b14ad59b217.png)
 
