@@ -1,7 +1,7 @@
-*** END OF SEMESTER 1 ***
+# END OF SEMESTER 1
 
-** What went well **
+## What went well **
 
-** What didn't go so well **
+## What didn't go so well
 
-** What you wouldve done differently **
+## What you wouldve done differently
