@@ -1,6 +1,6 @@
 # END OF SEMESTER 1
 
-## What went well **
+## What went well
 
 ## What didn't go so well
 
