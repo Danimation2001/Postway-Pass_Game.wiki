@@ -9,15 +9,18 @@
 3. Cute & Mysterious
 
 # Genre
-Postway Pass is an Adventure Rhythm turn-based RPG where players are encouraged to explore their surroundings and traverse through treacherous lands to find and collect mail. Enough mail needs to be collected in order for the player to progress to the next level, and each level has 3 'golden' mail that act as special items and when collected, open to reveal little exchanges between random people showing little humorous tidbits of their life. In order to find enough mail, the player must search all over the map and defeat the spirits that plague that levels in a turn-based beat style combat. Postway Pass is a cute, fun and dynamic game that over time unfolds to reveal a complex world and the spirit enemies past lives. Hidden mail reveals secrets and as the player progresses through the game they begin to uncover the world around them. 
+Postway Pass is an Adventure Rhythm RPG where players are encouraged to explore their surroundings and traverse through treacherous lands to find and collect mail. Enough mail needs to be collected in order for the player to progress to the next level, and each level has 3 'golden' mail that act as special items and when collected, open to reveal little exchanges between random people showing little humorous tidbits of their life. In order to find enough mail, the player must search all over the map and defeat the spirits that plague that levels in a turn-based beat style combat. Postway Pass is a cute, fun and dynamic game that over time unfolds to reveal a complex world and the spirit enemies past lives. Hidden mail reveals secrets and as the player progresses through the game they begin to uncover the world around them. 
 
 # World-Building and Narrative
 Postway Pass is set in a neo-futuristic world with creatures and spirits roaming the earth. The game begins with Ollie, shown working his 9-5 job at the post office. His manager, Wilbur the Elden Owl, tasks him with the job to collect mail from mischievous little spirits who have stolen them from mailboxes and hid them all around the world. The post office acts as a main portal area, similar to that of Crash Bandicoot. The post office has access to many doors that act as 'portals' to the next level. Each level is set around a specific season, with floating islands, mazes and towers. The levels are built around the seasonal theme, fitting both the colour palette and aesthetic of the respective season. The player must navigate around the level, finding access to the next island or exploring to collect mail and defeat enemies. 
 
+## Enemies
+Each level will have 1 main boss that are aesthetically and narratively tied to the theme of the level they reside in. Soundtracks played during combat will also reflect the main boss and the level's theme. In addition to this, 2 "mini bosses" can be found in each level that are essentially fragments or facets of the main boss. These mini bosses have similar design elements of the main boss but are smaller and are broken-down versions of them. As the player encounters each mini boss, they may be able to progressively piece together narrative elements that eventually lead to the core boss of the level. 
+
 # Mechanics & Systems
 
 ## Ink / Health 
-The parameter **_Ink_** functions as both the player's health bar and a resource to manage as combat skills rely on it as a form of "mana". During combat the ink bar will deplete by a small amount whenever the player selects an ability during their ***attack*** phase, and damage dealt by enemies will also deplete it. Players may replenish their ink bar during combat with ink crystals that serve as "potions". These crystals can be found and collected out of combat in the overworld while exploring. 
+The parameter **_Ink_** functions as both the player's health bar and a resource to manage as combat skills rely on it as a form of "mana". During combat the ink bar will deplete whenever the player fails to hit a note, as a way for enemies to deal "damage" to them. These ink crystals can be found and collected out of combat in the overworld while exploring, and function as an item to revive the player if they fully die in combat however these crystals will be rare to find as they are quite powerful. 
 
 ![88](https://user-images.githubusercontent.com/62206263/167300805-82b55fd5-fd54-4dd3-904e-ed546028439b.png)
 
@@ -42,6 +45,16 @@ Players will encounter enemies throughout the level that will trigger a turn-bas
 * 🛡️ **Defense Phase:** This phase functions as a way for the player to avoid damage dealt by enemy attacks. Each successful beat the player hits is a point of damage that will not be dealt to them. Missing a beat results in the player's ink (health) being depleted by an amount, consecutive misses during a defense phase will lower player health significantly. 
 
 ![image](https://user-images.githubusercontent.com/101615171/166116373-011e6b12-40ae-4226-82c6-2743009af264.png)
+
+**COMBAT DESIGN NOTES TO BE REFINED WHEN IMPLEMENTED IN-GAME**
+* Scrapping turn-based system
+* Combat triggered in overworld with some dialogue interaction from the “enemy” bosses > transitions straight into battle 
+* Combat will now function with a fully rhythm-based system in which the background soundtrack is the main spotlight of the “battle”; will be synchronised with player input
+* Players hit incoming notes on the screen using (4) arrow keys as input, synchronised with the accompanying soundtrack
+* Player must “survive” the duration of the soundtrack, hitting each note replenishes the player’s health bar while missing notes will deal damage to it. 
+* Player dies when health bar hits 0 
+* Combat Sequence ends once the song concludes
+
 
 
 # Level & Map Design
