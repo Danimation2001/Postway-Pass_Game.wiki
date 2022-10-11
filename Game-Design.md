@@ -31,20 +31,10 @@ Mail is strewn all around the game levels, in both plain sight and meticulously 
 ![99](https://user-images.githubusercontent.com/62206263/167300861-e48f5137-2266-4e9e-9c3e-84eb247bbaee.png)
 
 ## Combat
-Players will encounter enemies throughout the level that will trigger a turn-based combat system with beats and timing as its main feature of skill checks. Combat functions in two phases:
-* ⚔️ **Attack Phase:** the player has the option of choosing one action per attack turn from a list of abilities:
-  * Attack - player inflicts damage on the target 
-  * Buff - player buffs themselves for a higher damage output on their next attack phase
-  * Weaken - player inflicts a move, causing the enemy to deal a lower damage output on its next turn 
-  * Potion - player's ink (health) bar is replenished by an amount 
-    * _this ability is only usable if the player has ink crystal potions that can be collected in the overworld during exploration_ 
+Players will encounter enemies throughout the level that will trigger a turn-based combat system with beats and timing as its main feature of skill checks. 
 
-* _Once an action is selected, the beat bar will appear for the player to perform the ability with the beat-based skill check_
+![Untitled Diagram drawio](https://user-images.githubusercontent.com/101615171/195182830-faaf7baf-ef69-4c6b-8e41-bc932d0cb1c3.png)
 
-
-* 🛡️ **Defense Phase:** This phase functions as a way for the player to avoid damage dealt by enemy attacks. Each successful beat the player hits is a point of damage that will not be dealt to them. Missing a beat results in the player's ink (health) being depleted by an amount, consecutive misses during a defense phase will lower player health significantly. 
-
-![image](https://user-images.githubusercontent.com/101615171/166116373-011e6b12-40ae-4226-82c6-2743009af264.png)
 
 **COMBAT DESIGN NOTES TO BE REFINED WHEN IMPLEMENTED IN-GAME**
 * Scrapping turn-based system
