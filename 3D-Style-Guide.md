@@ -19,7 +19,7 @@ Used for texturing
 
 For the main character, a polycount of 4,000 is in effect for the base character without any extra added items (items such as the main character's bag, possible pen when not in combat, and clothing). With these items the polycount roughly 6,000. The in-combat pen that the main character uses is NOT included in this polycount. Characters that hold the same amount of value as the player are confined to the same rules.
 
-The ghost/spirit enemies that the player will be encountering have between 1,000 and 2,000 for the polycount (give or take 50%) due to their simpler nature and designs.
+The ghost/spirit enemies that the player will be encountering have between 5,000 and 10,000 for the polycount (give or take 50%) due to their various different designs.
 
 - **Our Characters Pen**
 
