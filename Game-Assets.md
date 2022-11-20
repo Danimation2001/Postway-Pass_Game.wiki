@@ -11,6 +11,7 @@ This page holds the list of assets needed for ***Postway Pass***.
 
 
 ## Environment Models & Textures
+### Level-Based Models
 * Big Rock
 * Bridge
 * Bushes
@@ -48,6 +49,32 @@ This page holds the list of assets needed for ***Postway Pass***.
 * Tower
 * Tree Stump
 * Willow Tree
+
+### Post Office-Based Models
+* Book
+  * Texture Variation: Blue, Green, Pink
+* Bookshelf
+* Candle
+* Candle (Mounted)
+* Cobweb 
+* Desk
+* Door
+  * Texture Variation: Plain, Autumn, Winter, Spring, Summer icons
+* Inkwell + Quill
+* Ivy
+  * Texture Variation: x4 types
+* Paper Stack
+* Parcels
+  * Texture Variation: Mail Logo, Pen Nib Logo
+* Picture Frame
+  * Texture Variation: x8 different animal portraits
+* Post Office Room (walls + floor)
+* Pot (Potted Plant)
+* Rug
+  * Texture Variation: Mail Logo, Stitches
+* Scroll 
+* Staircase
+* Stool
 
 
 ## UI
