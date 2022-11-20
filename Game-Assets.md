@@ -12,11 +12,22 @@ This page holds the list of assets needed for ***Postway Pass***.
 
 ## Environment Models & Textures
 * Big Rock
-* Bush
+* Bridge
+* Bushes
+  * Model Variation: Leaves & Flowers
+  * Texture Variation: Yellow, Purple, Pink Flowers 
+* Gazebo
+* Graveyard Fences
+* Graveyard Gate
+* Headstone
 * Ink Crystal
+* Lantern
+* Lily Pad
 * Log
 * Mail Collectable
 * Mailbox
+  * Model Variation: Snow-Covered (Winter Version)
+* Mausoleum + interior props
 * Maze
 * Mushroom 1 (Red) 
 * Mushroom 2 (Purple)
@@ -26,12 +37,17 @@ This page holds the list of assets needed for ***Postway Pass***.
 * Pillar (Crooked)
 * Pine Tree
   * Texture Variation: Orange, Green, Yellow 
+  * Model Variation: Snow-Covered (Winter Version) 
 * Plateau
 * Round Tree
-  * Texture Variation: Orange, Green Yellow
+  * Texture Variation: Orange, Green, Yellow, Pink (Spring Version)
 * Signpost
+  * Model Variation: Snow-Covered (Winter Version)
 * Small Rock
+* Stepping Stones (x5)
 * Tower
+* Tree Stump
+* Willow Tree
 
 
 ## UI
