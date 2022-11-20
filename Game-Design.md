@@ -33,6 +33,8 @@ Mail is strewn all around the game levels, in both plain sight and meticulously 
 ## Combat
 Players will encounter enemies throughout the level that will trigger a turn-based combat system with beats and timing as its main feature of skill checks. 
 
+Players will encounter a main boss at the end of each level that triggers a fully rhythm-based combat system in which the background soundtrack is the main spotlight of the battle. Combat soundtracks are created unique to each boss, encapsulating both the essence of each level's theme and boss narratives.
+
 ![Untitled Diagram drawio](https://user-images.githubusercontent.com/101615171/195182830-faaf7baf-ef69-4c6b-8e41-bc932d0cb1c3.png)
 
 
