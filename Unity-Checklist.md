@@ -1,26 +1,28 @@
 This page details the list of assets needed for a build of the game 
 
-## Scenes
+# Scenes
 - Main Menu Scene
 - Controls Scene
 - Post Office Scene
 - Any Level + Associated Battle Scene (if there is a battle)
 - End Credits Scene
 
-## Prefabs
+# Prefabs
 
-### Characters
+## Characters
 - Player
 
-- Wilbur 
-- Level Boss
+### NPC
+- Wilbur (in the post office)
+- Level Boss (in a level)
+- Battle Boss (in a battle scene)
 
 ### Systems
 - Game Manager
 - Pause Menu
 - Overworld UI
 - Scene Loader
-
+- Conductor (rhythm game)
 
 ### Props
 - Books
