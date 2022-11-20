@@ -31,7 +31,7 @@ This is a canvas prefab that contains the pause menu that appears when pressing 
 # Game Manager
 The **_Game Manager_** is very important to the game. It is a singleton and so only one exists when the game is ran, regardless of the scene. This makes it a very useful tool for holding important or persistent information between scenes and in all states of the game. It is also statically instanced, making it very easy to get and set information in the **_Game Manager_** from any script (by using `GameManager.Instance`) without needing to reference it first.
 
-It holds information such as which enemies have been defeated, which mail has been collected and how much the player is currently holding (same with potions), which enemy the player has encountered when they enter combat, where the player was before they entered combat, and much more.
+It holds information such as which mail have been collected and how many the player is currently holding, whether the player has beaten specific puzzles or bosses, any key items being held, where the player was before they entered combat, and much more.
 
 # Scene Loader
 This object and script manages scene transitions. By using the child **_Canvas_** we can animate all kinds of scene transition effects that play between scene changes. The **_Scene Loader_** is a prefab and it needs to be placed in every scene that we transition to (basically every scene).
