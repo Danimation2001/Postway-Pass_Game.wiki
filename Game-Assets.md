@@ -8,6 +8,7 @@ This page holds the list of assets needed for ***Postway Pass***.
 * Enemy models
   * Ghost model - includes texture variation on the same base model for efficiency:
     * Red, Purple, Brown with varied leaf shapes and eye shape on the masks 
+(add each boss model assets) 
 
 
 ## Environment Models & Textures
@@ -80,22 +81,24 @@ This page holds the list of assets needed for ***Postway Pass***.
 ## UI
 ### Main Menu / Title Page: 
 * Splash Art
-* Interactable Buttons: Start, Instructions, Quit
+* Interactable Buttons: Start, Controls, Quit
 
 ### Overworld:
 * Pause Screen:
   * Menu UI Pop-up
-  * Icons: Ink & Mail counters
-  * Interactable Buttons: Resume, Quit to Menu
+  * Icons: Normal & Gold Mail Icons
+  * Interactable Buttons: Resume, Quit 
 
 ### Combat:
-* Attack / Defense Phase Transitions
-* Player Ink/Health Bar
-* Enemy Health Bar
-* Ink Potion counter
-* Beat Bar
-* Beat Note & Striker Icons
-* Interactable Buttons: Attack, Buff Self, Weaken, Potion 
+* Player Health Bar
+  * Ollie Expression Sprites: 
+    * Neutral, Hurt, Defeat, Victory
+* Beat Striker Bar
+  * Seasonal Variation: Autumn, Winter, Spring
+* Combat Background
+  * Seasonal Variation: Autumn, Winter, Spring
+* Beat Note Icons
+* Beat Note Striker Icons
 
 ## Animations 
 ### Player:
@@ -113,6 +116,10 @@ This page holds the list of assets needed for ***Postway Pass***.
 ### Props: 
 - Ink Crystal Collectable Animation (idle spin + collected)
 - Mail Collectable Animation (idle spin + collected)
+- Headstone Hidden Mail Poof Animation
+- Gate Opening Animation
+- Ice Melting Animation
+- Key Collection Animation
 
 
 
