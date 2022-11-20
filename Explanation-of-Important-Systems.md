@@ -13,7 +13,7 @@ The camera is controlled using the **_Cinemachine_** system. This system makes i
 Each enemy type is a prefab object that is placed in the scene by a level designer. They have two main scripts to control their behaviour.
 
 # Collectables
-Collectables are quite simple mechanically. There's a **_Sphere Collider_** and a **_Rigidbody_** component to register collisions and when a player collides with it, the **_Game Manager_** adds one to its potion or mail count dependant on the object collected and the object is destroyed in the world. Each instance of a collectable has a unique ID property to identify each specific item in the scene. This ID **_must_ be unique** for every enemy as the **_Game Manager_** needs to use this ID in order to figure out which items have already been collected and in turn - deactivate them from the scene when the scene is loaded.
+Collectables are quite simple mechanically. There's a **_Sphere Collider_** and a **_Rigidbody_** component to register collisions and when a player collides with it, the **_Game Manager_** adds one to its counter dependant on the object collected and the object is destroyed in the world. Each instance of a collectable has a unique ID property to identify each specific item in the scene. This ID **_must_ be unique** for every enemy as the **_Game Manager_** needs to use this ID in order to figure out which items have already been collected and in turn - deactivate them from the scene when the scene is loaded.
 
 # Combat
 
