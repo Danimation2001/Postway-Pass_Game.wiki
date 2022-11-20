@@ -4,19 +4,16 @@ This page details the list of assets needed for a build of the game
 - Main Menu Scene
 - Controls Scene
 - Post Office Scene
-- Autumn Level + Battle Scene
-- Winter Level + Battle Scene
-- Spring level + Battle Scene
+- Any Level + Associated Battle Scene (if there is a battle)
 - End Credits Scene
 
 ## Prefabs
 
 ### Characters
 - Player
+
 - Wilbur 
-- Autumn Boss
-- Winter Boss
-- Spring Boss
+- Level Boss
 
 ### Systems
 - Game Manager
