@@ -88,6 +88,18 @@ This page holds the list of assets needed for ***Postway Pass***.
   * Menu UI Pop-up
   * Icons: Normal & Gold Mail Icons
   * Interactable Buttons: Resume, Quit 
+* Gold Mail Popup
+  * Scroll Background
+  * Floating Spirit Orb Sprites
+    * Boss Variation (x3) 
+  * Interactable Buttons: Close
+* Dialogue 
+  * Character Portrait Icons 
+    * Wilbur + Seasonal Bosses (x3) 
+  * Dialogue Bubble 
+  * Character Nameplate 
+  * Pen Nib Arrow 
+  * Interactable Buttons: Dialogue Options
 
 ### Combat:
 * Player Health Bar
@@ -95,10 +107,15 @@ This page holds the list of assets needed for ***Postway Pass***.
     * Neutral, Hurt, Defeat, Victory
 * Beat Striker Bar
   * Seasonal Variation: Autumn, Winter, Spring
-* Combat Background
+* Combat Background Illustration
   * Seasonal Variation: Autumn, Winter, Spring
 * Beat Note Icons
 * Beat Note Striker Icons
+
+### Game Over
+* Background Illustration
+* Interactable Buttons: Retry, Quit
+
 
 ## Animations 
 ### Player:
