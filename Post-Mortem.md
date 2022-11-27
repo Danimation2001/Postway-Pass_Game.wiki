@@ -59,7 +59,7 @@
 - Trello organised and used more
 - Version control a lot more well organised and more used; being used a lot more effectively.
 - Better workflow and more refined production pipeline. 
-- Last semester we felt like we did too much concerting, but this semester we felt like we had improved on this and Tahleia was able to be speedier and more general with the concepts, making our workflow quicker. 
+- Last semester we felt like we did too much concepting, but this semester we felt like we had improved on this and Tahleia was able to be speedier and more general with the concepts, making our workflow quicker. 
 - Refocusing on the combat/rhythm part of the game and overhauling the system
 - Implementation of the dialogue system added a depth to the narrative and a lot of charm. 
 - Enhanced collaboration among team members - Such as Kirsten, Tilly and Tahleia working on concept art, Tate and Daniel working on modelling/rigging, Daniel and Tilly working on programming
@@ -82,7 +82,6 @@
 - reduced level size - ‘demo’ level for PGF to reduce the time it took players to play. The purpose of the game is for the players to explore and take their time, but this ultimately shot us in the foot for PGF as players would give up or take too long to finish. 
 - Use of the issue tracker could’ve improved
 - Camera fixes 
-- Could’ve introduced the rhythm game more such as providing a tutorial or explanation; Some people felt like the rhythm game was sudden -> feeds into time management / playtesting 
+- Could’ve introduced the rhythm game more such as providing a tutorial or explanation; Some people felt like the rhythm game was sudden -> Feeds into time management / playtesting 
 —> In the future, we would focus more on the rhythm aspect of the game 
-- could’ve put more effort into the marketing aspects of the game such as the devlog and social media - I (Tilly) as the producer and marketing lead, I put more effort into things like programming and producer aspects of the game development and neglected the marketing side of my role. 
-
+- Could’ve put more effort into the marketing aspects of the game such as the devlog and social media - I (Tilly) as the producer and marketing lead, I put more effort into things like programming and producer aspects of the game development and neglected the marketing side of my role. 
